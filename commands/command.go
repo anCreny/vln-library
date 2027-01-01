@@ -5,6 +5,6 @@ import "encoding/json"
 type Command struct {
 	ID      string           `json:"id"`
 	Dir     commandDirection `json:"dir"`
-	Type    commandType      `json:"type"`
+	Type    CommandType      `json:"type"`
 	Payload json.RawMessage  `json:"payload"`
 }

@@ -1,13 +1,11 @@
 package commands
 
-type commandType string
+type CommandType string
 
-type CommandTypesArray []commandType
-
-func (t commandType) String() string {
+func (t CommandType) String() string {
 	return string(t)
 }
 
 // команда ping
 
-const CommandTypePing commandType = "ping"
+const CommandTypePing CommandType = "ping"
