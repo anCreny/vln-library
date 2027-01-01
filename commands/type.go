@@ -9,3 +9,9 @@ func (t CommandType) String() string {
 // команда ping
 
 const CommandTypePing CommandType = "ping"
+
+func AllTypes() []CommandType {
+	return []CommandType{
+		CommandTypePing,
+	}
+}
